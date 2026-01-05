@@ -1,0 +1,57 @@
+
+.home-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  height: 100vh;
+  padding: 40px;
+}
+
+.home-heading {
+  color: #ffffff;
+  font-size: 50px;
+  font-family: 'Roboto';
+}
+
+.home-paragraph {
+  color: #ffffff;
+  width: 50%;
+  font-size: 25px;
+  font-family: 'Roboto';
+}
+
+.find-jobs-btn {
+  background-color: #6366f1;
+  color: #ffffff;
+  height: 40px;
+  width: 100px;
+  border: 0;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 15px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.retry-btn-link {
+  text-decoration: none;
+}
+
+@media screen and (max-width: 767px) {
+  .home-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+    padding: 15px;
+    flex-grow: 1;
+  }
+
+  .home-heading {
+    font-size: 25px;
+    font-family: 'Roboto';
+  }
+
+  .home-paragraph {
+    font-size: 20px;
+    font-family: 'Roboto';
+    width: 100%;
+  }
+}
